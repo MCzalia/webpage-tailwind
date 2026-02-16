@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mpuza Paltform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+<!-- ================= NAVBAR ================= -->
+<header class="bg-orange-500 text-white px-6 flex items-center justify-between">
+
+  <!-- Logo -->
+   
+  <div class="text-2xl font-bold">Mpuza</div>
+
+  <!-- Menu -->
+  <nav class="hidden md:flex space-x-6 text-sm">
+   <div class="block"> <img src="people.svg" alt="" class="ml-8"><a href="#" class="hover:text-blue-500">My Network</a></div>
+   <div class="block"> <img src="book.svg" alt="" class="ml-4"><a href="#" class="hover:text-blue-500">Courses</a></div>
+   <div class="block"> <img src="notfy.svg" alt="" class="ml-6"><a href="#" class="hover:text-blue-500">Notifications</a></div>
+   <div class="block"> <img src="condom.svg" alt="" class="ml-6"><a href="#" class="hover:text-blue-500">Job Alerts</a></div>
+  </nav>
+
+  <!-- Search + Buttons -->
+  <div class="flex items-center space-x-6 mr-[40px]">
+    <input type="text" placeholder="Search" class="px-3 py-1 rounded text-black text-sm">
+     <div class="block"> <img src="mc (1).jpg" alt="" class=" h-7 w-7 rounded-full mt-1">
+      <select name="" id="" class="text-white bg-orange-500"><option class="mr-2" value="">Me</option>
+      </select>
+    </div>
+    <button class="bg-white text-orange-500 px-3 py-1 rounded text-sm font-semibold">Become Refresher</button>
+    <div class=""> <img src="dot.svg" alt="" class=" h-7 w-7 ml-4">
+      <select name="" id="" class="text-white bg-orange-500"><option value="">Switch</option>
+        <option value="">Zalia</option>
+        <option value="">Log out</option>
+      </select>
+  </div>
+ 
+</header>
+
+<!-- ================= MAIN CONTAINER ================= -->
+<div class="max-w-7xl mx-auto mt-6 grid grid-cols-12 gap-4 px-4">
+
+<!-- ================= LEFT SIDEBAR ================= -->
+<aside class="col-span-12 md:col-span-3 bg-white rounded shadow p-4 space-y-4">
+
+  <!-- Profile -->
+  <div class="text-center"><span>
+    <img src="bg.PNG" alt="" class="w-[260px] h-20 absolute">
+    <img src="mc (1).jpg" class="mx-auto w-20 h-20 rounded-full absolute ml-20 mt-5">
+    </span><br>
+    <h2 class="font-bold mt-20">NIYOMUGISHA Zalia</h2>
+    <p class="text-xs text-gray-500">Briefly describe who you are</p>
+    <a href="" class="text-xs text-blue-500 mt-1">Add Headline</a>
+  </div>
+
+  <hr>
+
+  <!-- Menu -->
+  <ul class="space-y-2 text-sm">
+    <li class="flex justify-between"><img src="eye.svg" alt=""><span class="ml-[-100px]">My Profile Viewer</span><span class="text-blue-400"><a href="">68</a></span></li>
+    <li class="flex justify-between"><img src="email.svg" alt=""><span class="ml-[-95px]">My Job Application</span><span class="text-blue-400"><a href="">13</a></span></li>
+    <li class="flex justify-between"><img class="w-5" src="person.svg" alt=""><span class="ml-[-95px]">Recruiter Interview</span><span class="text-blue-400"><a href="">10</a></span></li>
+    <li class="flex justify-between">&star;<span class="ml-[-100px]">Saved Favourite</span><span class="text-blue-400"><a href="">21</a></span></li>
+  </ul>
+
+  <hr>
+
+  <!-- Company Page -->
+  <div>
+    <h3 class="font-bold text-sm mb-2">Company Page Info</h3>
+    <p class="flex"><img src="email.svg" alt=""><span class="ml-2 text-ms">Create company page</span></p>
+    <br>
+     <span>
+<img src="bg.PNG" alt="" class="h-20 w-[270px] absolute ">
+<img src="down.png" alt="" class="h-12 w-15 absolute mt-8">
+</span>
+<br> 
+    
+    
+    <ul class="text-sm space-y-1 mt-20">
+      <li class="flex justify-between"><img src="eye.svg" alt=""><span class="ml-[-95px]">Page Visitors today</span><span class="text-blue-400"><a href="">99</a></span></li>
+      <li class="flex justify-between"><img class="w-5" src="person.svg" alt=""><span class="ml-[-80px]">Page Followers today</span><span class="text-blue-400"><a href="">47</a></span></li>
+      <li class="flex justify-between"><img class=" ml-[-3px]" src="email.svg" alt=""><span class="ml-[-70px]">Applicants show intrest</span><span class="text-blue-400"><a href="">11</a></span></li>
+    </ul>
+  </div>
+
+  <hr>
+ 
+  <!-- Groups -->
+  <div>
+    <h3 class="font-semibold text-sm ">Professional Group</h3>
+    <button class="text-blue-500 text-sm mt-1">+ Create New Group</button>
+  </div>
+
+</aside>
+
+<!-- ================= CENTER CONTENT ================= -->
+<main class="col-span-12 md:col-span-6 space-y-4">
+<!-- home box -->
+ <div class="bg-white p-2 rounded shadow">
+  <span>Home</span><span class="ml-[14cm] text-blue-500">&star;</span>
+ </div>
+<!-- Post Box -->
+<div class="bg-white p-4 rounded shadow">
+  <div class="flex items-center space-x-3">
+    <img src="mc (1).jpg" class="rounded-full h-10 w-10">
+    <input type="text" placeholder="I have a job, I can post to support jobless" class="w-full border rounded px-3 py-2 text-sm">
+  </div>
+
+  <div class="flex justify-between mt-3 ml-8">
+    <div class="text-sm text-blue-400 mr-[10.3cm]">
+      <span class="flex"><img class="h-5 w-7 ml-20" src="eye.svg" alt=""><select name="" id="" class="text-blue-400 ml-[-1px] mb-0"><option value="">Your Followers</option>
+      <option value="">@Zalia</option></select>
+    </span>
+    </div>
+     </div>
+     <hr>
+     <div class="flex justify-evenly ml-7 mt-3">
+     <img src="email.svg" alt="" class="h-5 w-5 ml-[1cm]">
+     <span class="text-blue-400 font-nomal"><select name="" id=""><option value="">&star;US$ 99.99</option>
+    <option value="">US$ 88.65</option>
+    </select></span>
+   <button class="bg-blue-500 text-white px-4 py-1 rounded text-sm ">Post</button>
+   <p class="text-blue-400 font-nomal">16,000 jobless</p>
+</div>
+</div>
+
+<!-- Job Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+
+  <div class="bg-white p-3 rounded shadow text-center">
+    <img src="image.png" class="mx-auto h-12 mb-2">
+    <h4 class="flex font-bold text-sm ml-8">Airtel Rwanda <img class="w-5" src="blue tick.svg" alt=""></h4>
+    <p class="text-xs text-gray-500">System Administrator</p>
+    <button class="mt-2 bg-green-500 text-white px-2 py-1 rounded text-xs">Urgent Hiring</button>
+  </div>
+
+  <div class="bg-white p-3 rounded shadow text-center">
+    <img src="bird.PNG" class="mx-auto h-15 mb-2">
+    <h4 class="flex font-bold text-sm ml-10">Twapele <img class="w-5" src="blue tick.svg" alt=""></h4>
+    <p class="text-xs text-gray-500">Machine Learning Engineer</p>
+    <button class="mt-2 bg-green-500 text-white px-2 py-1 rounded text-xs">Urgent Hiring</button>
+  </div>
+
+  <div class="bg-white p-3 rounded shadow text-center">
+    <img src="logo.PNG" class="mx-auto h-15 mb-2">
+    <h4 class="flex font-bold text-sm ml-10">Mpuza, Inc <img class="ml-2 w-5" src="blue tick.svg" alt=""></h4>
+    <p class="text-xs text-gray-500">Legal Officer</p>
+    <button class="mt-2 bg-green-500 text-white px-2 py-1 rounded text-xs">Urgent Hiring</button>
+  </div>
+
+</div>
+<!-- First job feed -->
+<div class="bg-white p-4 rounded shadow space-y-3">
+
+  <div class="flex items-center justify-between">
+    <div class="flex items-center space-x-2">
+      <div>
+        <div class="w-[3cm] h-2 bg-blue-500 py-2 rounded-[30px] " ></div>
+        
+      </div>
+    </div>
+    <button class="flex hover:text-blue-400 text-sm"><img src="person.svg" alt="" class="w-5 h-5 text-blue-500">Follow</button>
+  </div>
+
+  <div class="flex justify-between text-sm">
+    <div>
+      <p class="flex ml-20"> <img src="radias.svg" alt="" class="mr-3"> 3 Vacant Positions</p>
+      <p class="flex ml-20"> <img src="radias.svg" alt=""  class="mr-3"> 1 Year Experience</p>
+      <img src="radias.svg" alt=""  class="ml-20 mt-1">
+    </div>
+    <div class="text-red-500">
+      <table>
+     <tr>
+      <th>04</th>
+      <th>08</th>
+      <th>44</th>
+     </tr>
+     <tr class="text-black">
+      <td class="px-3">Hours</td>
+      <td class="px-3">Day</td>
+      <td class="px-3">Minutes</td>
+     </tr>
+
+      </table>
+    </div>
+  </div>
+<hr>
+  <div class="flex space-x-4 text-sm text-gray-600 ml-[5cm]">
+    <button class="flex hover:text-red-400"><img src="heart.svg" alt=""></button>
+    <button class="flex hover:text-red-400"><img src="message.svg" alt="" class="w-5 h-5 ml-3">Comment</button>
+    <button class="flex hover:text-red-400"><img src="share1.svg" alt="" class="w-5 h-5 ml-3">Share</button>
+    <button class="flex hover:text-red-400">&star;Favourite</button>
+  </div>
+</div>
+<!-- Job Feed -->
+<div class="bg-white p-4 rounded shadow space-y-3">
+
+  <div class="flex items-center justify-between">
+    <div class="flex items-center space-x-2">
+      <img src="aa.png" class="rounded-full">
+      <div>
+        <h3 class="flex text-sm">One Acre Fund <img src="blue tick.svg" alt=""> </h3>
+        
+      </div>
+    </div>
+    <button class="flex hover:text-blue-400 text-sm"><img src="person.svg" alt="" class="w-5 h-5 text-blue-500">Follow</button>
+  </div>
+
+  <div class="flex justify-between text-sm">
+    <div>
+      <p class="flex ml-20"> <img src="radias.svg" alt="" class="mr-3"> 3 Vacant Positions</p>
+      <p class="flex ml-20"> <img src="radias.svg" alt=""  class="mr-3"> 1 Year Experience</p>
+      <p class="flex ml-20"> <img src="radias.svg" alt=""  class="mr-3"> Bachelor Degree in Software Engineering</p>
+    </div>
+    <div class="text-red-500">
+      <table>
+     <tr>
+      <th>04</th>
+      <th>08</th>
+      <th>44</th>
+     </tr>
+     <tr class="text-black">
+      <td class="px-3">Hours</td>
+      <td class="px-3">Day</td>
+      <td class="px-3">Minutes</td>
+     </tr>
+
+      </table>
+    </div>
+  </div>
+<hr>
+  <div class="flex space-x-4 text-sm text-gray-600 ml-[5cm]">
+    <button class="flex hover:text-red-400"><img src="heart.svg" alt="">Like</button>
+    <button class="flex hover:text-red-400"><img src="message.svg" alt="" class="w-5 h-5 ml-3">Comment</button>
+    <button class="flex hover:text-red-400"><img src="share1.svg" alt="" class="w-5 h-5 ml-3">Share</button>
+    <button class="flex hover:text-red-400">&star;Favourite</button>
+  </div>
+
+</div>
+
+</main>
+
+<!-- ================= RIGHT SIDEBAR ================= -->
+<aside class="col-span-12 md:col-span-3 space-y-4">
+
+<!-- Profile Card -->
+<div class="flex justify-evenly">
+  <div class="bg-white p-4 rounded shadow text-center h-[5.8cm] w-[3.5cm]">
+  <img src="img3.png" class="mx-auto rounded-full h-[4cm]">
+  <p class="text-xs text-purple-400">We appleciate your Generocity</p>
+  </div>
+  <!-- Favourite Jobs -->
+<div class="bg-white p-4 rounded shadow h-[3cm] w-[4cm] ml-2">
+  <h3 class="text-xs mb-2 text-white bg-blue-400 w-100%" >⭐Favourite Jobs</h3>
+  <p class="text-xs text-gray-500">Click on intrest job⭐</p>
+  <p class="text-[12px] text-gray-500">To save it here to enable quick access</p>
+  <br>
+  <div class="bg-white p-4 rounded shadow h-[2.5cm] w-[4cm] ml-[-15px] mt-2">
+  <img class="mx-auto h-[1.8cm] w-100% mt-[-15px]" src="bg.PNG" alt="">
+  <p class="font-bold text-[9px]">Let us Revive your Dream</p>
+  </div>
+</div>
+</div>
+
+
+
+<!-- Job Details -->
+<div class="bg-white p-4 rounded shadow space-y-2">
+
+  <div class="flex items-center space-x-2">
+    <img src="down.png" class="h-10 w-15">
+    <div>
+      <h3 class="font-bold text-sm">Airtel Rwanda</h3>
+      <p class="text-[11px] text-gray-500"><b>Network & System</b> Administrator[full-time]</p>
+      <p class="text-[13px] text-gray-500">Telecommunication</p>
+    </div>
+  </div>
+  <div class="flex">
+    <button class="px-1 h-6 bg-orange-200 mt-5 ml-[3cm]">&star;</button>
+  <div class="text-red-500 ml-[0.5cm]">
+      <table>
+     <tr>
+      <th>04</th>
+      <th>08</th>
+      <th>44</th>
+     </tr>
+     <tr class="text-black">
+      <td class="px-1 text-[13px]">Hours</td>
+      <td class="px-1 text-[13px]">Day</td>
+      <td class="px-1 text-[13px]">Minutes</td>
+     </tr>
+
+      </table>
+    </div>
+    </div>
+  <hr>
+
+  <div>
+    <h4 class="font-semibold text-sm">Job Description</h4>
+    <p class="flex text-[10px] text-gray-600 mt-2" > <img src="radias.svg" alt="" class="mr-1"> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  </div>
+<div>
+  <h4 class="font-semibold text-sm">Number of postions</h4>
+  <p class="flex text-[10px] text-gray-600 mt-2" > <img src="radias.svg" alt="" class="mr-1"> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+</div>
+  <div>
+    <h4 class="font-semibold text-sm">Duties & Responsibilities</h4>
+    <p class="flex text-[10px] text-gray-600 mt-2" > <img src="radias.svg" alt="" class="mr-1"> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    <p class="flex text-[10px] text-gray-600 mt-2" > <img src="radias.svg" alt="" class="mr-1"> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    <p class="flex text-[10px] text-gray-600 mt-2" > <img src="radias.svg" alt="" class="mr-1"> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  </div>
+
+  <div>
+    <h4 class="font-semibold text-sm">Qualifications</h4>
+    <p class="flex text-[10px] text-gray-600 mt-2" > <img src="radias.svg" alt="" class="mr-1"> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    <p class="flex text-[10px] text-gray-600 mt-2" > <img src="radias.svg" alt="" class="mr-1"> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  </div>
+
+  <div>
+    <h4 class="font-semibold text-sm">Experience</h4>
+    <p class="flex text-[10px] text-gray-600 mt-2" > <img src="radias.svg" alt="" class="mr-1"> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  </div>
+
+  <div>
+    <h4 class="font-semibold text-sm">Certificate</h4>
+    <p class="flex text-[10px] text-gray-600 mt-2" > <img src="radias.svg" alt="" class="mr-1"> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  </div>
+
+</div>
+
+</aside>
+
+</div>
+
+</body>
+</html>
